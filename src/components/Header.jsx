@@ -8,7 +8,7 @@ const AmazingHeader = () => {
   const [hoveredIndex, setHoveredIndex] = useState(null);
 
   const links = [
-    { name: 'Manmohan', url: '/' },
+    { name: 'Home', url: '/' },
     { name: 'About', url: '/about' },
     { name: 'Projects', url: '/projects' },
     { name: 'Contact', url: '/contact' }

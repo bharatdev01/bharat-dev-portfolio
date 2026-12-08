@@ -52,14 +52,13 @@ const AmazingHeader = () => {
               {/* 2. ICON GROUP */}
               <div className="flex items-center gap-1">
                 {[
-                  { icon: <FaInstagram size={18} />, label: "Instagram" },
-                  { icon: <FaDribbble size={18} />, label: "Dribbble" },
-                  { icon: <FaLinkedinIn size={18} />, label: "LinkedIn" },
-                  { icon: <FaGithub size={18} />, label: "Github" },
+                  { icon: <FaInstagram size={18} />, label: "Instagram", href: "#" },
+                  { icon: <FaLinkedinIn size={18} />, label: "LinkedIn", href: "https://www.linkedin.com/in/bharatdev01" },
+                  { icon: <FaGithub size={18} />, label: "Github", href: "https://github.com/bharatdev01" },
                 ].map((item, index) => (
                   <React.Fragment key={index}>
                     <a
-                      href="#"
+                      href={href}
                       className="group/item relative w-10 h-10 lg:w-12 lg:h-12 flex items-center justify-center rounded-xl transition-all duration-500 hover:bg-black"
                     >
                       <div className="relative z-10 text-gray-400 group-hover/item:text-white group-hover/item:rotate-[360deg] transition-all duration-700">

@@ -159,13 +159,19 @@ const AmazingHeader = () => {
                 Social Channels
               </h4>
               <div className="flex flex-col text-2xl lg:text-3xl font-bold text-white space-y-2">
-                {["Instagram", "LinkedIn", "GitHub"].map((social) => (
+                {[
+                  { label: "Instagram", href: "#" },
+                  { label: "LinkedIn", href: "https://www.linkedin.com/in/bharatdev01" },
+                  { label: "GitHub", href: "https://github.com/bharatdev01" },
+                ].map(({ label, href }) => (
                   <a
-                    key={social}
-                    href="#"
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="hover:text-purple-600 hover:translate-x-[-10px] transition-all duration-300"
                   >
-                    {social}
+                    {label}
                   </a>
                 ))}
               </div>

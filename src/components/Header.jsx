@@ -58,7 +58,7 @@ const AmazingHeader = () => {
                 ].map((item, index) => (
                   <React.Fragment key={index}>
                     <a
-                      href={href}
+                      href={item.href}
                       className="group/item relative w-10 h-10 lg:w-12 lg:h-12 flex items-center justify-center rounded-xl transition-all duration-500 hover:bg-black"
                     >
                       <div className="relative z-10 text-gray-400 group-hover/item:text-white group-hover/item:rotate-[360deg] transition-all duration-700">

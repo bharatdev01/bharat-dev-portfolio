@@ -52,7 +52,7 @@ const Footer = () => {
           {/* 3. STRUCTURED SOCIAL GRID */}
           <div className="lg:col-span-4 border-l-0 lg:border-l-[1px] border-black pl-0 lg:pl-12 flex flex-col justify-between">
             <div className="grid grid-cols-2 gap-px bg-black border-[1px] border-black">
-              <SocialTile className="" Icon={SiGithub} label="Github" href="https://github.com/Bharat8533" />
+              <SocialTile className="" Icon={SiGithub} label="Github" href="https://github.com/bharatdev01" />
               <SocialTile className="" Icon={SiLinkedin} label="Linkedin" href="https://www.linkedin.com/in/bharatdev01" />
               <SocialTile className="col-span-2" Icon={SiGmail} label="Email" href="mailto:bharat30.dev@gmail.com" />
             </div>

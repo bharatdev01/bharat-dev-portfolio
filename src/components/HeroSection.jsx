@@ -100,29 +100,27 @@ const Hero = () => {
         </div>
 
         {/* Top Horizontal Rule */}
-        <div className="absolute top-[12%] left-0 w-full h-[1px] bg-black/[0.09]" />
+        <div className="absolute top-[10%] left-0 w-full h-[1px] bg-black/[0.09]" />
       </div>
 
       {/* --- MAIN CONTENT --- */}
-      <main className="relative z-20 pt-24 sm:pt-32 pb-16 md:pb-20 flex flex-col items-center px-4 sm:px-6">
+      <main className="relative z-20 pt-24 sm:pt-32 flex flex-col items-center px-4 sm:px-6">
         {/* Intro Text with Mask */}
-        <div className="mb-6 sm:mb-10 overflow-hidden text-center">
-          <p className="text-base sm:text-lg md:text-xl font-medium text-black tracking-tight animate-slide-up">
+        <div className="mb-2 overflow-hidden text-center">
+          <p className="hero-display-font text-base sm:text-lg md:text-xl font-medium text-black tracking-tight animate-slide-up">
             👋 Hi, My name is{" "}
             <span className="text-black font-bold">Bharat Sharma</span> and I am
-            a freelance
+            a <h1 className="font-[1000] break-words font-bold text-5xl tracking-tighter">  {splitText("SENIOR")} </h1>
           </p>
         </div>
-
         {/* HERO TYPOGRAPHY */}
-        <div className="w-full max-w-[1800px] px-2 sm:px-4 flex flex-col items-center relative group">
-          <h1 className="text-[11vw] sm:text-[12vw] md:text-[10rem] lg:text-[12rem] font-[1000] leading-[0.85] tracking-tighter uppercase transition-all duration-700 hover:skew-x-[-3deg] text-center break-words">
-            {splitText("Fullstack")}
-            <span className="text-purple-600"> & </span>
+        <div className="hero-display-font w-full max-w-[1800px] px-2 sm:px-4 flex flex-col items-center relative group">
+          <h1 className="text-[11vw] sm:text-[12vw] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase transition-all duration-700 hover:skew-x-[-3deg] text-center break-words">
+            {splitText("Software")}
           </h1>
 
-          <div className="relative mt-2 sm:mt-4 md:mt-6">
-            <h1 className="text-[11vw] sm:text-[12vw] md:text-[11rem] lg:text-[13rem] font-[1000] leading-[0.85] tracking-tighter uppercase text-black stroke-text group-hover:text-black transition-all duration-1000 text-center break-words">
+          <div className="relative">
+            <h1 className="text-[11vw] sm:text-[12vw] md:text-[11rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase text-black stroke-text group-hover:text-black transition-all duration-1000 text-center break-words">
               {splitText("Developer")}
             </h1>
             {/* Floating Arrow */}
@@ -179,9 +177,9 @@ const Hero = () => {
 
               <p className="text-[13px] md:text-[14px] leading-[1.8] text-black/80 tracking-tight font-medium text-left sm:text-justify">
                 <span className="text-black font-bold">
-                  A software developer
+                  A Senior Software Developer
                 </span>{" "}
-                with ~3 years of hands-on experience building dynamic and
+                with 3+ years of hands-on experience building dynamic and
                 responsive web applications.
                 <br />I work across both front-end and back-end development,
                 using technologies like{" "}
@@ -221,6 +219,30 @@ const Hero = () => {
       <style
         dangerouslySetInnerHTML={{
           __html: `
+          @font-face {
+            font-family: 'Bricolage Grotesque';
+            src: url('https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/bricolagegrotesque/BricolageGrotesque%5Bopsz,wdth,wght%5D.ttf') format('truetype');
+            font-style: normal;
+            font-weight: 100 900;
+            font-display: swap;
+          }
+
+          .hero-display-font {
+            font-family: 'Kinetic Bricolage', 'Bricolage Grotesque', Inter, sans-serif;
+          }
+
+          .hero-display-font h1 {
+            display: inline-block;
+            font-family: 'Kinetic Bricolage', 'Bricolage Grotesque', Inter, sans-serif;
+            letter-spacing: -0.03em;
+            font-variation-settings: "wght" 640, "wdth" 75, "opsz" 96;
+            color: rgb(17, 17, 17);
+            white-space: pre;
+            will-change: transform, font-variation-settings;
+            transform: translate3d(0px, 0px, 0px);
+            transition: none;
+          }
+
           .stroke-text {
             -webkit-text-stroke: 1.5px rgba(255,255,255,0.2);
           }

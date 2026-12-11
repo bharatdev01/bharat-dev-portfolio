@@ -100,27 +100,27 @@ const Hero = () => {
         </div>
 
         {/* Top Horizontal Rule */}
-        <div className="absolute top-[10%] left-0 w-full h-[1px] bg-black/[0.09]" />
+        <div className="absolute top-[7%] sm:top-[10%] left-0 w-full h-[1px] bg-black/[0.09]" />
       </div>
 
       {/* --- MAIN CONTENT --- */}
-      <main className="relative z-20 pt-24 sm:pt-32 flex flex-col items-center px-4 sm:px-6">
+      <main className="relative z-20 pt-20 sm:pt-32 flex flex-col items-center px-4 sm:px-6">
         {/* Intro Text with Mask */}
-        <div className="mb-2 overflow-hidden text-center">
+        <div className="sm:mb-2 overflow-hidden text-center">
           <p className="hero-display-font text-base sm:text-lg md:text-xl font-medium text-black tracking-tight animate-slide-up">
             👋 Hi, My name is{" "}
             <span className="text-black font-bold">Bharat Sharma</span> and I am
-            a <h1 className="font-[1000] break-words font-bold text-5xl tracking-tighter">  {splitText("SENIOR")} </h1>
+            a <h1 className="font-[1000] break-words font-bold text-3xl sm:text-5xl tracking-tighter">  {splitText("SENIOR")} </h1>
           </p>
         </div>
         {/* HERO TYPOGRAPHY */}
         <div className="hero-display-font w-full max-w-[1800px] px-2 sm:px-4 flex flex-col items-center relative group">
-          <h1 className="text-[11vw] sm:text-[12vw] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase transition-all duration-700 hover:skew-x-[-3deg] text-center break-words">
+          <h1 className="text-[8rem] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase transition-all duration-700 hover:skew-x-[-3deg] text-center break-words">
             {splitText("Software")}
           </h1>
 
           <div className="relative">
-            <h1 className="text-[11vw] sm:text-[12vw] md:text-[11rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase text-black stroke-text group-hover:text-black transition-all duration-1000 text-center break-words">
+            <h1 className="text-[8rem] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase text-black stroke-text group-hover:text-black transition-all duration-1000 text-center break-words">
               {splitText("Developer")}
             </h1>
             {/* Floating Arrow */}

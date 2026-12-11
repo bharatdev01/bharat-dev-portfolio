@@ -115,12 +115,12 @@ const Hero = () => {
         </div>
         {/* HERO TYPOGRAPHY */}
         <div className="hero-display-font w-full max-w-[1800px] px-2 sm:px-4 flex flex-col items-center relative group">
-          <h1 className="text-[8rem] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase transition-all duration-700 hover:skew-x-[-3deg] text-center break-words">
+          <h1 className="text-[7rem] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase transition-all duration-700 hover:skew-x-[-3deg] text-center break-words">
             {splitText("Software")}
           </h1>
 
           <div className="relative">
-            <h1 className="text-[8rem] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase text-black stroke-text group-hover:text-black transition-all duration-1000 text-center break-words">
+            <h1 className="text-[7rem] md:text-[10rem] lg:text-[20rem] font-[1000] leading-[0.75] tracking-tighter uppercase text-black stroke-text group-hover:text-black transition-all duration-1000 text-center break-words">
               {splitText("Developer")}
             </h1>
             {/* Floating Arrow */}
